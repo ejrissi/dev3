@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: contactmicroservice
+
+  datasource:
+    url: jdbc:h2:mem:condb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  h2:
+    console:
+      enabled: true
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+  cloud:
+    config:
+      enabled: false
+    discovery:
+      enabled: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'

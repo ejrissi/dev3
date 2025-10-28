@@ -1,0 +1,34 @@
+
+server:
+  port: 8081
+
+spring:
+  application:
+    name: contacttype
+
+  datasource:
+    url: jdbc:h2:mem:contactTypedb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  h2:
+    console:
+      enabled: true
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+  cloud:
+    config:
+      enabled: false
+    discovery:
+      enabled: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
